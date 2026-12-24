@@ -1,0 +1,11 @@
+{
+  "name": "buho-menu-digital",
+  "version": "1.0.0",
+  "description": "QR-ready digital menu for restaurants — Spanish, mobile-first, zero dependencies.",
+  "scripts": {
+    "start": "npx --yes serve -l 3000 ."
+  },
+  "keywords": ["digital-menu", "qr", "restaurant", "uruguay", "mobile-first"],
+  "author": "Búho Labs — Muhammad Whiz",
+  "license": "MIT"
+}

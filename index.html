@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORIGEN — Carta digital</title>
+<link rel="stylesheet" href="menu.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23120B08'/%3E%3Ccircle cx='11' cy='14' r='4' fill='%23FB923C'/%3E%3Ccircle cx='21' cy='14' r='4' fill='%23FB923C'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="m-head">
+  <div class="brand">
+    <span class="b-mark">🦉</span>
+    <div><b>ORIGEN</b><small>café de especialidad · Rambla 1912</small></div>
+  </div>
+  <div class="head-actions">
+    <button class="call-btn" id="callWaiter">🧑‍🍳 Llamar mozo</button>
+    <button class="bill-btn" id="askBill">💵 Pedir la cuenta</button>
+  </div>
+</header>
+
+<div class="search-bar">
+  <input id="q" type="search" placeholder="Buscar en la carta…">
+</div>
+
+<nav class="cats" id="cats"></nav>
+
+<main class="list" id="list"></main>
+
+<footer class="m-foot">
+  <p>Carta digital por <b>Búho Labs</b> — actualizada hoy, 8:00 hs</p>
+  <p class="wifi">📶 WiFi: ORIGEN-1912 · clave: tueste-medio</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="menu.js"></script>
+</body>
+</html>
